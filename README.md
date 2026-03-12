@@ -1,4 +1,4 @@
-# Project 5 — E-Commerce Operations Analytics & Sales Performance Reporting
+# Project - E-Commerce Operations Analytics & Sales Performance Reporting
 
 **Organization:** Aware Custom Biometric Wearables  
 **Websites:** [awarecbw.com](https://awarecbw.com) · [awareindustrial.com](https://www.awareindustrial.com) · [awaredefense.us](https://awaredefense.us)  
