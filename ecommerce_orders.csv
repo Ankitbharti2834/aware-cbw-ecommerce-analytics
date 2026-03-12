@@ -1,0 +1,601 @@
+order_id,date,channel,product,segment,units,revenue,fulfillment_days,customer_type,ga_session_source,conversion_event,return_flag
+ORD-20000,2023-01-01,awaredefense.us,Aware EarDefender,Healthcare,27,6882.12,2,Wholesale,paid_search,checkout_start,Y
+ORD-20001,2023-01-03,awareindustrial.com,Aware EarShield,Sports,18,3731.1,4,Wholesale,email,add_to_cart,N
+ORD-20002,2023-01-03,awaredefense.us,Aware CEP,Healthcare,19,3817.46,2,New,social,add_to_cart,N
+ORD-20003,2023-01-05,Direct B2B,Aware EarShield,Defense,26,4056.7,2,New,direct,purchase,N
+ORD-20004,2023-01-07,awaredefense.us,3D Ear Scan,Sports,3,682.93,7,Returning,referral,checkout_start,N
+ORD-20005,2023-01-08,awaredefense.us,3D Ear Scan,Defense,25,5935.41,4,Wholesale,social,purchase,N
+ORD-20006,2023-01-10,awaredefense.us,Aware EarDefender,Sports,2,319.98,8,Wholesale,direct,checkout_start,N
+ORD-20007,2023-01-11,awarecbw.com,3D Ear Scan,Healthcare,19,5498.67,4,Returning,email,checkout_start,Y
+ORD-20008,2023-01-13,Direct B2B,Aware EarDefender,Defense,3,575.51,10,New,organic_search,checkout_start,N
+ORD-20009,2023-01-16,awareindustrial.com,Aware EchoLock,Sports,23,6049.69,14,Wholesale,direct,checkout_start,N
+ORD-20010,2023-01-16,awaredefense.us,Aware EchoLock,Sports,7,1696.49,3,New,social,purchase,N
+ORD-20011,2023-01-18,awaredefense.us,Aware EchoLock,Sports,2,418.8,7,Wholesale,organic_search,add_to_cart,N
+ORD-20012,2023-01-20,Direct B2B,Aware RadioCOMM,Healthcare,9,2696.31,2,New,referral,add_to_cart,Y
+ORD-20013,2023-01-23,awaredefense.us,Aware EarDefender,Sports,10,1751.02,12,Wholesale,direct,add_to_cart,N
+ORD-20014,2023-01-26,Amazon,Aware EarBud,Industrial,18,3611.72,14,Wholesale,organic_search,add_to_cart,N
+ORD-20015,2023-01-28,awaredefense.us,Aware EchoLock,Defense,28,6861.52,9,New,paid_search,checkout_start,Y
+ORD-20016,2023-01-28,Direct B2B,Aware EarBud,Healthcare,19,3355.41,7,Wholesale,social,purchase,N
+ORD-20017,2023-01-31,awaredefense.us,Aware CEP,Defense,13,1988.15,12,Returning,direct,checkout_start,N
+ORD-20018,2023-02-01,awaredefense.us,Aware EarDefender,Defense,25,5344.66,8,Wholesale,referral,checkout_start,N
+ORD-20019,2023-02-02,awareindustrial.com,Aware EarDefender,Sports,18,2732.16,14,New,email,checkout_start,N
+ORD-20020,2023-02-04,Amazon,Aware CEP,Industrial,21,4568.31,4,Returning,social,checkout_start,N
+ORD-20021,2023-02-07,awaredefense.us,3D Ear Scan,Healthcare,20,4767.59,4,New,social,purchase,Y
+ORD-20022,2023-02-10,awaredefense.us,3D Ear Scan,Defense,23,4319.89,14,Returning,email,checkout_start,N
+ORD-20023,2023-02-10,Direct B2B,Aware EarDefender,Healthcare,29,6447.92,7,Wholesale,referral,add_to_cart,Y
+ORD-20024,2023-02-11,Amazon,Aware EarBud,Healthcare,1,189.52,12,Returning,social,add_to_cart,N
+ORD-20025,2023-02-11,awaredefense.us,Aware EchoLock,Sports,19,3776.02,7,Returning,referral,add_to_cart,N
+ORD-20026,2023-02-14,awaredefense.us,Aware EchoLock,Healthcare,15,3280.16,11,Wholesale,referral,checkout_start,Y
+ORD-20027,2023-02-15,Amazon,3D Ear Scan,Healthcare,7,1668.73,13,Returning,paid_search,checkout_start,N
+ORD-20028,2023-02-15,awareindustrial.com,Aware CEP,Defense,3,572.96,2,Returning,social,purchase,N
+ORD-20029,2023-02-17,awareindustrial.com,Aware EchoLock,Healthcare,21,3449.84,8,Wholesale,direct,purchase,N
+ORD-20030,2023-02-18,Amazon,Aware EchoLock,Industrial,6,947.24,5,Returning,paid_search,purchase,N
+ORD-20031,2023-02-18,awareindustrial.com,Aware RadioCOMM,Defense,15,3926.23,7,Returning,direct,purchase,Y
+ORD-20032,2023-02-19,Direct B2B,Aware EchoLock,Sports,27,5628.35,10,Returning,email,add_to_cart,N
+ORD-20033,2023-02-21,awarecbw.com,Aware EchoLock,Sports,8,1778.14,12,Returning,direct,checkout_start,N
+ORD-20034,2023-02-24,awareindustrial.com,3D Ear Scan,Defense,7,1254.51,8,Returning,organic_search,add_to_cart,N
+ORD-20035,2023-02-25,awaredefense.us,Aware EchoLock,Defense,29,4453.8,3,Wholesale,direct,add_to_cart,N
+ORD-20036,2023-02-28,awareindustrial.com,Aware EarShield,Sports,25,6331.26,9,New,paid_search,add_to_cart,N
+ORD-20037,2023-03-02,awarecbw.com,Aware EchoLock,Healthcare,12,2370.34,8,Wholesale,email,add_to_cart,N
+ORD-20038,2023-03-04,Direct B2B,Aware EarBud,Sports,26,6884.08,10,Wholesale,social,add_to_cart,N
+ORD-20039,2023-03-06,Direct B2B,Aware CEP,Defense,9,2152.37,4,Wholesale,direct,add_to_cart,N
+ORD-20040,2023-03-08,Amazon,Aware CEP,Healthcare,22,6251.3,7,Wholesale,referral,add_to_cart,Y
+ORD-20041,2023-03-11,awaredefense.us,3D Ear Scan,Sports,17,4741.6,14,New,social,purchase,Y
+ORD-20042,2023-03-12,Direct B2B,Aware EarShield,Sports,29,4618.09,2,Returning,organic_search,add_to_cart,Y
+ORD-20043,2023-03-12,awarecbw.com,Aware RadioCOMM,Sports,1,195.16,9,Wholesale,paid_search,purchase,N
+ORD-20044,2023-03-12,Amazon,Aware RadioCOMM,Defense,2,389.41,10,New,email,purchase,N
+ORD-20045,2023-03-14,awaredefense.us,Aware EchoLock,Healthcare,16,3323.01,2,New,referral,checkout_start,N
+ORD-20046,2023-03-16,awarecbw.com,Aware EarShield,Industrial,23,3473.51,3,Wholesale,referral,checkout_start,Y
+ORD-20047,2023-03-17,Direct B2B,Aware EarBud,Healthcare,13,2655.8,7,New,email,purchase,N
+ORD-20048,2023-03-20,Amazon,3D Ear Scan,Healthcare,4,818.8,6,Returning,organic_search,purchase,N
+ORD-20049,2023-03-23,Amazon,Aware EchoLock,Industrial,6,1573.73,5,New,direct,checkout_start,N
+ORD-20050,2023-03-24,awaredefense.us,Aware EarShield,Industrial,9,2645.5,14,Returning,email,purchase,N
+ORD-20051,2023-03-24,awaredefense.us,Aware EarDefender,Healthcare,30,5111.4,10,Wholesale,paid_search,purchase,Y
+ORD-20052,2023-03-24,awareindustrial.com,Aware EarShield,Industrial,6,1342.25,8,Wholesale,direct,add_to_cart,N
+ORD-20053,2023-03-24,Amazon,Aware EarDefender,Defense,10,1868.7,4,Returning,email,checkout_start,Y
+ORD-20054,2023-03-26,awaredefense.us,Aware RadioCOMM,Sports,6,1788.4,9,Wholesale,direct,checkout_start,N
+ORD-20055,2023-03-26,Amazon,Aware CEP,Healthcare,15,2582.41,11,New,email,purchase,N
+ORD-20056,2023-03-26,awaredefense.us,Aware RadioCOMM,Industrial,16,3585.58,5,Wholesale,organic_search,add_to_cart,N
+ORD-20057,2023-03-27,Direct B2B,Aware CEP,Healthcare,5,810.02,11,Wholesale,organic_search,checkout_start,Y
+ORD-20058,2023-03-27,awarecbw.com,3D Ear Scan,Healthcare,24,5830.1,13,New,paid_search,purchase,N
+ORD-20059,2023-03-28,Amazon,Aware EarShield,Industrial,11,2383.86,14,Returning,referral,purchase,N
+ORD-20060,2023-03-31,awareindustrial.com,Aware CEP,Defense,16,3315.18,6,Returning,direct,add_to_cart,N
+ORD-20061,2023-04-02,awarecbw.com,Aware EarBud,Defense,20,5421.12,10,New,referral,purchase,N
+ORD-20062,2023-04-02,Direct B2B,Aware EchoLock,Industrial,28,6143.67,12,Wholesale,social,add_to_cart,N
+ORD-20063,2023-04-02,awareindustrial.com,Aware EchoLock,Healthcare,11,1993.84,8,Returning,direct,purchase,N
+ORD-20064,2023-04-02,awarecbw.com,3D Ear Scan,Industrial,23,3807.43,10,Wholesale,email,checkout_start,N
+ORD-20065,2023-04-02,awareindustrial.com,Aware RadioCOMM,Healthcare,22,5276.78,9,Returning,paid_search,checkout_start,N
+ORD-20066,2023-04-04,Amazon,3D Ear Scan,Defense,3,475.41,11,New,referral,purchase,N
+ORD-20067,2023-04-04,Amazon,Aware EchoLock,Defense,15,3043.81,5,Wholesale,organic_search,checkout_start,N
+ORD-20068,2023-04-05,awaredefense.us,Aware CEP,Industrial,10,2628.3,10,Wholesale,paid_search,checkout_start,Y
+ORD-20069,2023-04-05,awarecbw.com,Aware EchoLock,Healthcare,22,6439.76,9,New,email,add_to_cart,N
+ORD-20070,2023-04-08,awarecbw.com,3D Ear Scan,Healthcare,13,2765.82,12,New,paid_search,checkout_start,N
+ORD-20071,2023-04-08,awarecbw.com,Aware EarDefender,Healthcare,13,2178.94,2,Wholesale,organic_search,add_to_cart,N
+ORD-20072,2023-04-08,Amazon,Aware RadioCOMM,Defense,9,2654.03,7,Wholesale,direct,add_to_cart,N
+ORD-20073,2023-04-08,awareindustrial.com,Aware RadioCOMM,Industrial,12,2138.41,2,Returning,referral,purchase,Y
+ORD-20074,2023-04-10,awareindustrial.com,3D Ear Scan,Sports,20,3676.98,11,New,referral,checkout_start,Y
+ORD-20075,2023-04-12,awareindustrial.com,Aware EarDefender,Defense,26,5839.23,3,Returning,social,checkout_start,N
+ORD-20076,2023-04-14,Direct B2B,Aware EarBud,Sports,10,1791.51,12,Wholesale,organic_search,purchase,Y
+ORD-20077,2023-04-16,Amazon,Aware RadioCOMM,Defense,27,7043.26,8,New,organic_search,add_to_cart,N
+ORD-20078,2023-04-18,awareindustrial.com,Aware RadioCOMM,Healthcare,13,3009.59,2,Returning,social,add_to_cart,N
+ORD-20079,2023-04-21,Amazon,Aware EarBud,Defense,28,7419.08,11,Returning,organic_search,checkout_start,N
+ORD-20080,2023-04-21,awarecbw.com,Aware CEP,Defense,27,7604.75,12,Wholesale,organic_search,add_to_cart,Y
+ORD-20081,2023-04-22,Direct B2B,Aware EarDefender,Healthcare,28,4362.61,2,Wholesale,direct,add_to_cart,Y
+ORD-20082,2023-04-24,awareindustrial.com,Aware EarShield,Defense,24,4906.23,12,Wholesale,paid_search,checkout_start,N
+ORD-20083,2023-04-24,awarecbw.com,Aware EarBud,Healthcare,9,1697.13,3,New,direct,add_to_cart,N
+ORD-20084,2023-04-25,Direct B2B,Aware EchoLock,Defense,30,7540.37,13,Wholesale,direct,purchase,N
+ORD-20085,2023-04-25,awareindustrial.com,Aware EarDefender,Healthcare,18,4638.19,12,Returning,referral,checkout_start,N
+ORD-20086,2023-04-27,Direct B2B,Aware EarBud,Sports,9,1718.24,3,New,email,checkout_start,N
+ORD-20087,2023-04-30,Amazon,Aware EarBud,Sports,5,1097.89,5,Wholesale,organic_search,purchase,N
+ORD-20088,2023-05-01,awaredefense.us,Aware CEP,Healthcare,29,6114.66,14,New,social,add_to_cart,Y
+ORD-20089,2023-05-01,Direct B2B,3D Ear Scan,Defense,8,2149.37,11,New,paid_search,add_to_cart,N
+ORD-20090,2023-05-01,awareindustrial.com,Aware EarDefender,Healthcare,8,2384.3,4,New,direct,checkout_start,N
+ORD-20091,2023-05-01,Amazon,Aware CEP,Healthcare,8,1950.31,13,Wholesale,organic_search,add_to_cart,N
+ORD-20092,2023-05-03,awaredefense.us,Aware EarBud,Defense,25,4437.47,5,New,paid_search,checkout_start,N
+ORD-20093,2023-05-06,awareindustrial.com,Aware EarShield,Sports,7,1880.87,14,Wholesale,social,add_to_cart,N
+ORD-20094,2023-05-08,Amazon,Aware EarBud,Defense,20,5979.7,14,Wholesale,paid_search,add_to_cart,N
+ORD-20095,2023-05-11,awarecbw.com,Aware EarBud,Defense,5,1298.54,13,New,direct,purchase,N
+ORD-20096,2023-05-13,awarecbw.com,Aware RadioCOMM,Industrial,6,1072.76,2,Wholesale,organic_search,purchase,Y
+ORD-20097,2023-05-16,awareindustrial.com,Aware EarDefender,Defense,8,1234.14,3,New,email,add_to_cart,N
+ORD-20098,2023-05-17,awaredefense.us,Aware EarDefender,Healthcare,15,2661.13,8,Wholesale,organic_search,checkout_start,N
+ORD-20099,2023-05-19,awarecbw.com,Aware EchoLock,Defense,6,1631.51,6,New,social,purchase,N
+ORD-20100,2023-05-19,awareindustrial.com,3D Ear Scan,Healthcare,15,4213.37,9,New,direct,checkout_start,N
+ORD-20101,2023-05-22,awaredefense.us,Aware CEP,Sports,9,1814.94,13,Wholesale,referral,checkout_start,N
+ORD-20102,2023-05-22,Amazon,3D Ear Scan,Industrial,13,3047.18,6,New,email,purchase,N
+ORD-20103,2023-05-23,awareindustrial.com,Aware RadioCOMM,Sports,15,4023.54,5,Wholesale,referral,checkout_start,Y
+ORD-20104,2023-05-24,Direct B2B,Aware EarBud,Healthcare,6,1629.1,4,Returning,referral,checkout_start,N
+ORD-20105,2023-05-27,Amazon,Aware EarDefender,Healthcare,4,687.34,6,New,social,checkout_start,Y
+ORD-20106,2023-05-28,awaredefense.us,Aware EarShield,Industrial,26,5827.99,2,Returning,direct,add_to_cart,N
+ORD-20107,2023-05-30,awarecbw.com,Aware RadioCOMM,Industrial,19,3468.41,7,Wholesale,social,add_to_cart,N
+ORD-20108,2023-06-01,awaredefense.us,Aware EchoLock,Healthcare,6,1136.13,4,Wholesale,direct,purchase,N
+ORD-20109,2023-06-04,Direct B2B,Aware RadioCOMM,Healthcare,3,764.19,4,Returning,referral,purchase,N
+ORD-20110,2023-06-05,awaredefense.us,Aware RadioCOMM,Defense,17,3083.55,11,Wholesale,referral,purchase,Y
+ORD-20111,2023-06-07,Amazon,Aware RadioCOMM,Sports,14,2291.27,8,New,organic_search,checkout_start,N
+ORD-20112,2023-06-07,Amazon,Aware EchoLock,Defense,15,3459.24,14,Returning,social,add_to_cart,N
+ORD-20113,2023-06-07,awareindustrial.com,3D Ear Scan,Industrial,9,1816.26,13,New,social,purchase,N
+ORD-20114,2023-06-08,Direct B2B,Aware EarDefender,Healthcare,25,7321.53,9,New,direct,checkout_start,N
+ORD-20115,2023-06-09,Amazon,Aware EarDefender,Industrial,19,3500.38,3,New,paid_search,checkout_start,N
+ORD-20116,2023-06-12,Amazon,Aware EchoLock,Defense,26,7333.32,14,Returning,direct,purchase,N
+ORD-20117,2023-06-12,awareindustrial.com,3D Ear Scan,Healthcare,29,5969.64,6,Returning,referral,add_to_cart,Y
+ORD-20118,2023-06-15,awarecbw.com,Aware EarBud,Industrial,24,5485.1,13,Wholesale,paid_search,add_to_cart,N
+ORD-20119,2023-06-16,Amazon,Aware CEP,Defense,27,4512.75,7,Wholesale,referral,checkout_start,N
+ORD-20120,2023-06-17,Amazon,Aware EchoLock,Defense,11,2613.1,14,Returning,email,checkout_start,N
+ORD-20121,2023-06-18,awaredefense.us,Aware CEP,Sports,24,6678.22,4,Returning,direct,purchase,N
+ORD-20122,2023-06-18,awarecbw.com,Aware EarShield,Sports,14,3075.33,6,Wholesale,social,add_to_cart,N
+ORD-20123,2023-06-19,Amazon,3D Ear Scan,Healthcare,2,596.35,4,Wholesale,direct,checkout_start,N
+ORD-20124,2023-06-21,Direct B2B,Aware EchoLock,Sports,4,1109.15,14,Wholesale,paid_search,checkout_start,N
+ORD-20125,2023-06-21,awareindustrial.com,Aware EarDefender,Industrial,30,6650.59,13,New,social,checkout_start,Y
+ORD-20126,2023-06-24,Direct B2B,Aware EchoLock,Defense,2,325.35,6,New,direct,checkout_start,N
+ORD-20127,2023-06-26,awareindustrial.com,Aware EchoLock,Industrial,4,1184.79,5,Returning,social,purchase,Y
+ORD-20128,2023-06-27,Amazon,Aware EarShield,Sports,26,6776.7,4,Wholesale,direct,purchase,Y
+ORD-20129,2023-06-27,Amazon,Aware EarBud,Healthcare,23,5902.41,7,New,referral,checkout_start,N
+ORD-20130,2023-06-27,Amazon,3D Ear Scan,Sports,27,6665.84,5,Returning,direct,purchase,Y
+ORD-20131,2023-06-30,awaredefense.us,Aware RadioCOMM,Sports,10,2600.98,7,New,organic_search,purchase,N
+ORD-20132,2023-07-03,awareindustrial.com,Aware CEP,Sports,6,1307.43,3,New,social,checkout_start,N
+ORD-20133,2023-07-05,awareindustrial.com,Aware EchoLock,Defense,30,7433.43,6,Wholesale,referral,checkout_start,N
+ORD-20134,2023-07-05,Amazon,3D Ear Scan,Sports,4,634.98,5,Wholesale,referral,add_to_cart,N
+ORD-20135,2023-07-06,awareindustrial.com,Aware EarDefender,Industrial,1,276.29,8,New,paid_search,purchase,Y
+ORD-20136,2023-07-07,Amazon,Aware RadioCOMM,Healthcare,29,6343.11,9,Returning,organic_search,purchase,Y
+ORD-20137,2023-07-10,awareindustrial.com,Aware EarShield,Healthcare,28,5226.28,6,New,email,add_to_cart,N
+ORD-20138,2023-07-12,Amazon,Aware EarDefender,Industrial,12,3005.83,10,Wholesale,social,add_to_cart,Y
+ORD-20139,2023-07-14,awareindustrial.com,3D Ear Scan,Healthcare,7,1599.15,2,Returning,paid_search,add_to_cart,N
+ORD-20140,2023-07-14,awaredefense.us,Aware EchoLock,Industrial,12,2262.47,5,Wholesale,direct,checkout_start,N
+ORD-20141,2023-07-14,awarecbw.com,3D Ear Scan,Sports,16,3645.23,7,New,email,add_to_cart,N
+ORD-20142,2023-07-15,awaredefense.us,Aware CEP,Industrial,24,5855.09,7,Returning,organic_search,add_to_cart,N
+ORD-20143,2023-07-15,awaredefense.us,Aware CEP,Sports,2,357.27,6,Wholesale,paid_search,checkout_start,Y
+ORD-20144,2023-07-18,Direct B2B,Aware EarBud,Sports,11,2202.35,13,Wholesale,social,checkout_start,N
+ORD-20145,2023-07-20,awareindustrial.com,Aware EarDefender,Defense,21,5614.75,9,Wholesale,direct,purchase,N
+ORD-20146,2023-07-20,awaredefense.us,Aware EarBud,Healthcare,7,1058.66,8,Returning,referral,checkout_start,N
+ORD-20147,2023-07-22,awarecbw.com,Aware CEP,Healthcare,21,3598.76,13,Wholesale,email,checkout_start,N
+ORD-20148,2023-07-23,awaredefense.us,Aware EchoLock,Industrial,19,5505.48,9,New,referral,add_to_cart,N
+ORD-20149,2023-07-23,awarecbw.com,Aware CEP,Industrial,2,355.23,11,Wholesale,paid_search,add_to_cart,N
+ORD-20150,2023-07-26,Direct B2B,3D Ear Scan,Defense,13,3231.01,3,Wholesale,organic_search,checkout_start,N
+ORD-20151,2023-07-28,Direct B2B,Aware EarShield,Industrial,25,5523.2,10,New,organic_search,purchase,Y
+ORD-20152,2023-07-29,awaredefense.us,Aware EarBud,Defense,22,5675.73,10,Returning,email,purchase,N
+ORD-20153,2023-07-31,awarecbw.com,Aware CEP,Healthcare,16,2622.13,3,Wholesale,direct,checkout_start,N
+ORD-20154,2023-08-02,awarecbw.com,Aware CEP,Healthcare,11,2933.32,9,New,email,add_to_cart,N
+ORD-20155,2023-08-02,Amazon,Aware RadioCOMM,Defense,22,5763.17,2,Wholesale,paid_search,checkout_start,N
+ORD-20156,2023-08-03,Direct B2B,3D Ear Scan,Defense,5,1373.41,4,New,organic_search,checkout_start,N
+ORD-20157,2023-08-04,Amazon,3D Ear Scan,Defense,29,7412.33,4,Wholesale,paid_search,add_to_cart,N
+ORD-20158,2023-08-06,awarecbw.com,Aware EarDefender,Defense,2,510.51,10,Wholesale,organic_search,checkout_start,N
+ORD-20159,2023-08-06,awarecbw.com,Aware EarBud,Sports,24,4298.06,8,Returning,email,checkout_start,N
+ORD-20160,2023-08-07,Direct B2B,Aware EarDefender,Defense,11,2897.56,3,Returning,email,checkout_start,N
+ORD-20161,2023-08-08,awaredefense.us,Aware EchoLock,Sports,16,2660.69,13,Returning,organic_search,checkout_start,N
+ORD-20162,2023-08-08,awarecbw.com,Aware EchoLock,Healthcare,10,1630.8,14,Wholesale,email,checkout_start,N
+ORD-20163,2023-08-09,awaredefense.us,Aware RadioCOMM,Industrial,19,4713.43,12,Wholesale,paid_search,checkout_start,N
+ORD-20164,2023-08-10,awareindustrial.com,Aware EchoLock,Healthcare,19,3644.58,8,Wholesale,direct,add_to_cart,N
+ORD-20165,2023-08-12,awareindustrial.com,Aware EarShield,Sports,8,2075.1,13,New,email,add_to_cart,N
+ORD-20166,2023-08-15,awaredefense.us,Aware EarDefender,Defense,13,2600.67,6,Wholesale,paid_search,purchase,N
+ORD-20167,2023-08-16,Amazon,Aware CEP,Healthcare,9,2260.31,8,Returning,email,purchase,N
+ORD-20168,2023-08-19,Amazon,Aware EarDefender,Defense,14,3880.34,5,Wholesale,direct,checkout_start,N
+ORD-20169,2023-08-22,Amazon,Aware EarDefender,Industrial,7,1170.43,3,Returning,organic_search,add_to_cart,N
+ORD-20170,2023-08-24,awarecbw.com,Aware EarShield,Healthcare,10,2950.14,12,New,email,purchase,N
+ORD-20171,2023-08-25,Direct B2B,3D Ear Scan,Healthcare,19,2958.96,4,Wholesale,direct,checkout_start,N
+ORD-20172,2023-08-25,awarecbw.com,Aware EarDefender,Healthcare,11,2520.32,12,Wholesale,organic_search,checkout_start,Y
+ORD-20173,2023-08-27,Direct B2B,Aware EarDefender,Industrial,14,4107.12,2,Returning,email,add_to_cart,N
+ORD-20174,2023-08-30,awaredefense.us,Aware EarBud,Industrial,5,902.63,4,Wholesale,referral,checkout_start,N
+ORD-20175,2023-09-01,awareindustrial.com,Aware EchoLock,Defense,28,4462.62,12,New,direct,checkout_start,N
+ORD-20176,2023-09-01,awaredefense.us,3D Ear Scan,Industrial,4,1039.04,8,Returning,email,add_to_cart,N
+ORD-20177,2023-09-04,Amazon,Aware EarBud,Defense,21,4494.99,3,Returning,direct,purchase,N
+ORD-20178,2023-09-07,awaredefense.us,Aware EarShield,Industrial,8,1718.59,12,New,organic_search,add_to_cart,N
+ORD-20179,2023-09-09,awareindustrial.com,Aware RadioCOMM,Sports,19,5434.99,14,New,social,purchase,Y
+ORD-20180,2023-09-12,Direct B2B,Aware EarBud,Defense,18,3592.52,7,Wholesale,organic_search,add_to_cart,N
+ORD-20181,2023-09-12,Direct B2B,Aware EchoLock,Sports,23,6313.91,12,New,direct,purchase,N
+ORD-20182,2023-09-12,awareindustrial.com,Aware EarShield,Sports,8,1746.28,5,New,email,purchase,Y
+ORD-20183,2023-09-15,Amazon,Aware EarBud,Healthcare,25,5252.47,11,New,organic_search,purchase,Y
+ORD-20184,2023-09-18,awaredefense.us,Aware EarShield,Healthcare,20,5732.85,3,Returning,referral,add_to_cart,N
+ORD-20185,2023-09-21,awarecbw.com,Aware EarBud,Industrial,16,2458.28,12,Returning,organic_search,checkout_start,N
+ORD-20186,2023-09-21,Direct B2B,3D Ear Scan,Defense,14,3202.31,4,New,referral,add_to_cart,N
+ORD-20187,2023-09-24,Amazon,Aware EarBud,Healthcare,24,5667.97,14,Returning,paid_search,add_to_cart,N
+ORD-20188,2023-09-25,awaredefense.us,Aware RadioCOMM,Sports,23,5915.03,13,New,social,add_to_cart,N
+ORD-20189,2023-09-25,Direct B2B,Aware EchoLock,Industrial,18,3172.32,14,Wholesale,direct,checkout_start,N
+ORD-20190,2023-09-27,Direct B2B,Aware EarBud,Defense,14,3135.76,6,Returning,referral,add_to_cart,N
+ORD-20191,2023-09-30,awaredefense.us,Aware CEP,Defense,17,2981.01,9,Wholesale,direct,checkout_start,N
+ORD-20192,2023-10-02,awarecbw.com,3D Ear Scan,Industrial,25,6614.94,11,New,organic_search,add_to_cart,N
+ORD-20193,2023-10-04,Direct B2B,Aware EchoLock,Defense,29,8555.43,10,New,organic_search,add_to_cart,N
+ORD-20194,2023-10-04,awarecbw.com,Aware EarBud,Industrial,14,3281.79,14,Returning,social,purchase,Y
+ORD-20195,2023-10-07,awaredefense.us,Aware EarBud,Defense,2,482.17,12,New,organic_search,add_to_cart,N
+ORD-20196,2023-10-07,awarecbw.com,Aware EarDefender,Sports,25,5365.6,13,Wholesale,paid_search,add_to_cart,N
+ORD-20197,2023-10-07,awareindustrial.com,Aware EchoLock,Industrial,22,5175.96,8,New,email,checkout_start,Y
+ORD-20198,2023-10-07,awarecbw.com,Aware EarShield,Industrial,30,5208.14,6,Returning,direct,purchase,N
+ORD-20199,2023-10-10,awaredefense.us,Aware EarDefender,Healthcare,20,3450.14,10,Returning,organic_search,checkout_start,Y
+ORD-20200,2023-10-12,Amazon,Aware EarBud,Sports,30,4965.31,9,New,direct,add_to_cart,Y
+ORD-20201,2023-10-13,awaredefense.us,Aware CEP,Industrial,24,3840.63,2,New,direct,purchase,N
+ORD-20202,2023-10-13,awarecbw.com,Aware EarBud,Industrial,16,4288.04,5,Wholesale,paid_search,checkout_start,N
+ORD-20203,2023-10-16,awaredefense.us,Aware EarDefender,Defense,22,4646.08,4,New,organic_search,checkout_start,N
+ORD-20204,2023-10-19,awarecbw.com,Aware EarBud,Sports,30,6446.03,11,Wholesale,social,checkout_start,N
+ORD-20205,2023-10-19,Direct B2B,Aware RadioCOMM,Sports,30,4863.02,4,Wholesale,direct,checkout_start,N
+ORD-20206,2023-10-22,Direct B2B,Aware CEP,Defense,19,4486.55,5,Returning,direct,checkout_start,N
+ORD-20207,2023-10-24,Direct B2B,Aware CEP,Defense,23,5799.64,4,Returning,social,add_to_cart,N
+ORD-20208,2023-10-27,awarecbw.com,Aware EchoLock,Defense,12,3558.87,12,New,email,add_to_cart,Y
+ORD-20209,2023-10-30,awareindustrial.com,Aware EarShield,Industrial,11,2977.9,6,Returning,referral,add_to_cart,N
+ORD-20210,2023-10-30,awaredefense.us,Aware CEP,Sports,28,7159.56,11,New,social,purchase,N
+ORD-20211,2023-10-31,awarecbw.com,Aware EarShield,Defense,9,2087.42,11,New,direct,purchase,N
+ORD-20212,2023-10-31,awarecbw.com,Aware EarShield,Sports,22,5288.89,9,Returning,organic_search,checkout_start,Y
+ORD-20213,2023-10-31,awarecbw.com,3D Ear Scan,Sports,5,1191.49,10,Wholesale,direct,purchase,N
+ORD-20214,2023-11-01,Direct B2B,Aware EchoLock,Healthcare,22,4966.1,7,Wholesale,paid_search,checkout_start,N
+ORD-20215,2023-11-04,Amazon,Aware EarBud,Defense,12,3471.21,5,Returning,email,add_to_cart,N
+ORD-20216,2023-11-06,awarecbw.com,Aware RadioCOMM,Healthcare,28,7248.0,7,New,referral,checkout_start,N
+ORD-20217,2023-11-09,awarecbw.com,Aware CEP,Industrial,28,6154.16,12,Returning,social,checkout_start,N
+ORD-20218,2023-11-11,awareindustrial.com,Aware EarBud,Industrial,26,7415.74,3,Wholesale,social,checkout_start,Y
+ORD-20219,2023-11-13,awarecbw.com,Aware CEP,Sports,30,8285.02,4,New,paid_search,purchase,N
+ORD-20220,2023-11-16,Direct B2B,Aware EarShield,Defense,25,4909.83,4,Wholesale,paid_search,purchase,Y
+ORD-20221,2023-11-17,awarecbw.com,Aware RadioCOMM,Sports,6,1174.06,8,New,email,purchase,N
+ORD-20222,2023-11-17,Amazon,Aware RadioCOMM,Industrial,15,2423.53,7,Wholesale,email,purchase,N
+ORD-20223,2023-11-17,Direct B2B,Aware EarShield,Sports,17,4406.58,6,Wholesale,direct,purchase,N
+ORD-20224,2023-11-17,Amazon,Aware EarBud,Defense,6,1775.22,12,New,paid_search,add_to_cart,N
+ORD-20225,2023-11-18,Amazon,Aware EarShield,Industrial,29,5222.23,11,Returning,paid_search,purchase,N
+ORD-20226,2023-11-21,awaredefense.us,Aware EchoLock,Sports,1,158.13,2,New,social,purchase,N
+ORD-20227,2023-11-22,awaredefense.us,Aware EarShield,Defense,30,6770.58,14,Wholesale,organic_search,add_to_cart,N
+ORD-20228,2023-11-22,Amazon,Aware EarDefender,Industrial,19,5421.66,13,Returning,organic_search,checkout_start,N
+ORD-20229,2023-11-23,awarecbw.com,Aware EarBud,Industrial,16,3858.1,5,New,email,checkout_start,N
+ORD-20230,2023-11-25,Amazon,Aware EarBud,Defense,26,5212.79,13,Wholesale,email,checkout_start,N
+ORD-20231,2023-11-27,awaredefense.us,Aware EarBud,Sports,25,4284.55,12,New,social,purchase,N
+ORD-20232,2023-11-27,awareindustrial.com,Aware EarBud,Industrial,11,1786.36,3,New,direct,add_to_cart,N
+ORD-20233,2023-11-29,Amazon,Aware EchoLock,Healthcare,7,1205.6,11,New,referral,purchase,N
+ORD-20234,2023-12-01,awarecbw.com,Aware CEP,Sports,7,1978.34,4,New,direct,checkout_start,N
+ORD-20235,2023-12-04,Amazon,3D Ear Scan,Sports,2,367.42,7,Wholesale,organic_search,add_to_cart,N
+ORD-20236,2023-12-07,awareindustrial.com,Aware EarShield,Industrial,24,3790.07,3,Wholesale,direct,add_to_cart,N
+ORD-20237,2023-12-07,awaredefense.us,Aware CEP,Industrial,5,1216.96,2,Returning,paid_search,checkout_start,N
+ORD-20238,2023-12-09,awaredefense.us,3D Ear Scan,Defense,9,2620.19,4,Returning,social,add_to_cart,Y
+ORD-20239,2023-12-09,Direct B2B,Aware EarBud,Sports,3,547.92,11,New,email,checkout_start,N
+ORD-20240,2023-12-12,Amazon,3D Ear Scan,Healthcare,11,1841.88,3,New,email,purchase,N
+ORD-20241,2023-12-14,Amazon,Aware EarBud,Healthcare,16,4664.17,4,New,organic_search,purchase,N
+ORD-20242,2023-12-14,awareindustrial.com,Aware EarDefender,Healthcare,21,3503.41,7,New,email,add_to_cart,N
+ORD-20243,2023-12-17,Amazon,Aware RadioCOMM,Healthcare,12,2771.6,12,New,organic_search,purchase,N
+ORD-20244,2023-12-18,Direct B2B,Aware EarShield,Sports,17,4836.96,7,Wholesale,organic_search,purchase,N
+ORD-20245,2023-12-18,awarecbw.com,3D Ear Scan,Healthcare,30,7592.31,12,New,direct,checkout_start,N
+ORD-20246,2023-12-20,awaredefense.us,Aware EchoLock,Defense,24,3601.63,4,New,referral,purchase,N
+ORD-20247,2023-12-20,Amazon,Aware CEP,Sports,19,4599.61,14,Wholesale,referral,checkout_start,Y
+ORD-20248,2023-12-21,awarecbw.com,Aware EarDefender,Healthcare,26,5923.14,3,Returning,email,purchase,Y
+ORD-20249,2023-12-24,awareindustrial.com,Aware RadioCOMM,Industrial,13,3104.19,12,Wholesale,direct,checkout_start,N
+ORD-20250,2023-12-24,Amazon,Aware CEP,Healthcare,27,6274.0,10,Returning,direct,purchase,N
+ORD-20251,2023-12-24,Direct B2B,Aware EarDefender,Healthcare,20,5296.4,3,New,referral,add_to_cart,Y
+ORD-20252,2023-12-24,awarecbw.com,Aware CEP,Healthcare,21,5411.02,7,New,referral,purchase,Y
+ORD-20253,2023-12-25,Amazon,Aware EchoLock,Healthcare,15,3995.21,6,Returning,social,purchase,N
+ORD-20254,2023-12-27,awaredefense.us,3D Ear Scan,Sports,20,3476.32,10,New,social,add_to_cart,N
+ORD-20255,2023-12-30,awareindustrial.com,Aware RadioCOMM,Sports,27,7310.67,11,Returning,direct,purchase,N
+ORD-20256,2023-12-30,Direct B2B,Aware EarBud,Sports,13,3822.1,12,Returning,organic_search,checkout_start,N
+ORD-20257,2024-01-01,awarecbw.com,Aware EarDefender,Healthcare,7,1178.84,10,Returning,direct,checkout_start,Y
+ORD-20258,2024-01-04,Amazon,Aware EarShield,Sports,29,6747.13,8,Returning,direct,add_to_cart,N
+ORD-20259,2024-01-07,awareindustrial.com,Aware EarDefender,Industrial,30,5232.84,8,New,paid_search,checkout_start,N
+ORD-20260,2024-01-09,Amazon,3D Ear Scan,Sports,22,5300.24,9,New,organic_search,checkout_start,Y
+ORD-20261,2024-01-10,awareindustrial.com,Aware RadioCOMM,Sports,25,4887.4,6,New,paid_search,add_to_cart,N
+ORD-20262,2024-01-13,awarecbw.com,3D Ear Scan,Sports,15,3212.2,10,Returning,referral,purchase,N
+ORD-20263,2024-01-15,awareindustrial.com,Aware EarDefender,Sports,27,7397.48,11,Wholesale,referral,purchase,N
+ORD-20264,2024-01-18,awaredefense.us,Aware CEP,Healthcare,18,5054.63,13,New,email,purchase,N
+ORD-20265,2024-01-19,awarecbw.com,Aware EarDefender,Defense,2,445.68,2,Returning,paid_search,checkout_start,N
+ORD-20266,2024-01-21,awaredefense.us,Aware RadioCOMM,Healthcare,23,5885.12,14,New,direct,add_to_cart,Y
+ORD-20267,2024-01-24,Direct B2B,3D Ear Scan,Sports,30,5304.0,7,Returning,direct,purchase,N
+ORD-20268,2024-01-27,Direct B2B,Aware EarDefender,Industrial,8,1738.25,13,Returning,paid_search,purchase,N
+ORD-20269,2024-01-29,awarecbw.com,3D Ear Scan,Defense,18,4918.66,8,Returning,paid_search,add_to_cart,Y
+ORD-20270,2024-01-30,awaredefense.us,Aware RadioCOMM,Sports,22,5702.02,12,New,email,purchase,N
+ORD-20271,2024-02-01,awaredefense.us,Aware EchoLock,Industrial,7,1202.94,5,New,referral,add_to_cart,Y
+ORD-20272,2024-02-01,awarecbw.com,Aware CEP,Defense,22,3919.38,4,Wholesale,direct,add_to_cart,N
+ORD-20273,2024-02-01,Direct B2B,Aware EarShield,Sports,21,5817.3,2,New,social,purchase,N
+ORD-20274,2024-02-04,awarecbw.com,Aware EchoLock,Sports,12,2983.58,12,Wholesale,paid_search,purchase,N
+ORD-20275,2024-02-07,awareindustrial.com,Aware EarBud,Sports,22,6151.17,3,Wholesale,paid_search,checkout_start,N
+ORD-20276,2024-02-08,awarecbw.com,Aware CEP,Industrial,9,2194.5,2,Wholesale,social,add_to_cart,N
+ORD-20277,2024-02-08,Direct B2B,Aware EarShield,Sports,2,531.95,8,Returning,email,purchase,N
+ORD-20278,2024-02-10,awareindustrial.com,Aware EchoLock,Healthcare,29,6573.64,7,New,paid_search,purchase,N
+ORD-20279,2024-02-11,awareindustrial.com,Aware EarBud,Defense,30,8211.39,14,Wholesale,direct,add_to_cart,N
+ORD-20280,2024-02-12,Direct B2B,Aware EarBud,Defense,12,3464.71,12,New,social,checkout_start,N
+ORD-20281,2024-02-14,awaredefense.us,3D Ear Scan,Industrial,18,5099.08,3,Returning,organic_search,add_to_cart,N
+ORD-20282,2024-02-14,awaredefense.us,Aware CEP,Healthcare,9,1523.77,4,New,referral,purchase,N
+ORD-20283,2024-02-17,Amazon,Aware EarDefender,Sports,2,552.42,13,New,paid_search,purchase,N
+ORD-20284,2024-02-18,awarecbw.com,Aware EarShield,Defense,27,6030.05,11,Returning,email,add_to_cart,N
+ORD-20285,2024-02-18,Direct B2B,Aware RadioCOMM,Defense,17,3394.85,9,Returning,social,checkout_start,N
+ORD-20286,2024-02-21,Amazon,Aware EarDefender,Industrial,6,1756.47,5,Wholesale,organic_search,add_to_cart,Y
+ORD-20287,2024-02-24,awaredefense.us,Aware EarShield,Industrial,17,4921.46,7,New,paid_search,add_to_cart,N
+ORD-20288,2024-02-24,Direct B2B,Aware RadioCOMM,Defense,19,3664.17,5,Returning,email,add_to_cart,N
+ORD-20289,2024-02-26,awarecbw.com,Aware EarShield,Healthcare,27,8085.99,6,New,social,add_to_cart,N
+ORD-20290,2024-02-28,awaredefense.us,Aware EarBud,Sports,25,6380.82,6,Wholesale,paid_search,checkout_start,N
+ORD-20291,2024-03-01,Amazon,Aware EarDefender,Defense,23,5770.7,13,Returning,organic_search,purchase,Y
+ORD-20292,2024-03-03,awarecbw.com,3D Ear Scan,Sports,17,3847.88,7,Returning,organic_search,purchase,N
+ORD-20293,2024-03-05,awaredefense.us,Aware EarShield,Sports,18,2992.77,5,Returning,direct,add_to_cart,Y
+ORD-20294,2024-03-05,awarecbw.com,Aware EarBud,Sports,12,3281.93,10,Returning,organic_search,purchase,N
+ORD-20295,2024-03-08,awareindustrial.com,Aware EarShield,Healthcare,2,449.65,2,Wholesale,email,checkout_start,N
+ORD-20296,2024-03-09,awarecbw.com,Aware EchoLock,Industrial,15,3239.06,12,Returning,direct,add_to_cart,Y
+ORD-20297,2024-03-11,Direct B2B,3D Ear Scan,Sports,1,296.67,6,Returning,referral,checkout_start,Y
+ORD-20298,2024-03-12,Direct B2B,Aware RadioCOMM,Healthcare,18,3436.38,11,New,organic_search,add_to_cart,N
+ORD-20299,2024-03-12,awareindustrial.com,Aware EarShield,Healthcare,22,3979.57,2,New,direct,add_to_cart,N
+ORD-20300,2024-03-14,Amazon,Aware RadioCOMM,Defense,24,6637.38,7,New,direct,checkout_start,N
+ORD-20301,2024-03-14,Amazon,Aware EarShield,Healthcare,26,7589.72,14,New,email,add_to_cart,N
+ORD-20302,2024-03-16,Amazon,Aware EarDefender,Defense,10,1661.28,7,Returning,paid_search,add_to_cart,Y
+ORD-20303,2024-03-16,awareindustrial.com,Aware EarBud,Industrial,26,4404.81,7,Returning,direct,checkout_start,N
+ORD-20304,2024-03-19,awaredefense.us,Aware CEP,Healthcare,11,3070.0,10,New,paid_search,purchase,N
+ORD-20305,2024-03-19,awaredefense.us,Aware EarShield,Industrial,8,1538.03,11,Wholesale,organic_search,purchase,Y
+ORD-20306,2024-03-22,awaredefense.us,Aware EchoLock,Sports,13,2414.71,8,New,referral,checkout_start,N
+ORD-20307,2024-03-22,awareindustrial.com,Aware EchoLock,Defense,2,495.96,11,New,email,purchase,Y
+ORD-20308,2024-03-24,awaredefense.us,Aware EarShield,Sports,11,2160.73,14,Returning,direct,purchase,N
+ORD-20309,2024-03-25,Amazon,Aware EchoLock,Industrial,29,4690.26,14,New,organic_search,purchase,Y
+ORD-20310,2024-03-27,awarecbw.com,Aware EarBud,Sports,26,7462.4,3,New,direct,add_to_cart,Y
+ORD-20311,2024-03-27,awareindustrial.com,3D Ear Scan,Defense,5,797.25,4,New,email,add_to_cart,N
+ORD-20312,2024-03-29,Direct B2B,Aware EchoLock,Industrial,27,5500.46,3,Returning,social,add_to_cart,N
+ORD-20313,2024-04-01,awareindustrial.com,Aware EchoLock,Defense,20,3789.33,14,Wholesale,social,add_to_cart,N
+ORD-20314,2024-04-03,awaredefense.us,Aware EarBud,Defense,11,3011.27,2,New,direct,checkout_start,N
+ORD-20315,2024-04-03,awarecbw.com,Aware CEP,Healthcare,12,2879.78,8,New,organic_search,add_to_cart,N
+ORD-20316,2024-04-04,Amazon,Aware EchoLock,Sports,16,4415.91,6,New,organic_search,purchase,N
+ORD-20317,2024-04-05,awarecbw.com,Aware EarDefender,Healthcare,13,2795.91,3,Wholesale,paid_search,checkout_start,N
+ORD-20318,2024-04-06,awarecbw.com,Aware CEP,Sports,25,3827.25,13,Returning,social,checkout_start,Y
+ORD-20319,2024-04-06,Direct B2B,3D Ear Scan,Sports,3,715.39,7,New,social,checkout_start,Y
+ORD-20320,2024-04-06,awarecbw.com,Aware EarBud,Industrial,5,1001.77,13,Wholesale,direct,checkout_start,N
+ORD-20321,2024-04-06,awaredefense.us,Aware EarBud,Industrial,6,1218.93,13,Returning,paid_search,add_to_cart,Y
+ORD-20322,2024-04-08,Direct B2B,3D Ear Scan,Sports,26,6704.2,8,Returning,referral,add_to_cart,N
+ORD-20323,2024-04-08,awareindustrial.com,Aware CEP,Industrial,6,951.79,3,Wholesale,referral,checkout_start,Y
+ORD-20324,2024-04-11,awarecbw.com,3D Ear Scan,Industrial,16,4462.8,13,Wholesale,email,add_to_cart,N
+ORD-20325,2024-04-12,awareindustrial.com,Aware EchoLock,Sports,17,4645.15,10,New,paid_search,checkout_start,N
+ORD-20326,2024-04-15,awareindustrial.com,3D Ear Scan,Healthcare,18,4373.41,4,Wholesale,paid_search,purchase,N
+ORD-20327,2024-04-17,awareindustrial.com,Aware EarDefender,Defense,29,7298.4,13,Returning,email,checkout_start,N
+ORD-20328,2024-04-19,awarecbw.com,Aware EarDefender,Defense,6,1472.54,14,Returning,email,add_to_cart,N
+ORD-20329,2024-04-22,Direct B2B,Aware EarBud,Industrial,12,3144.01,5,Wholesale,email,purchase,N
+ORD-20330,2024-04-25,awarecbw.com,Aware EarBud,Sports,11,2720.94,9,New,direct,checkout_start,N
+ORD-20331,2024-04-26,awareindustrial.com,Aware EarDefender,Industrial,3,765.36,4,Returning,organic_search,checkout_start,N
+ORD-20332,2024-04-27,awarecbw.com,Aware CEP,Industrial,21,4264.63,8,New,social,checkout_start,N
+ORD-20333,2024-04-28,Direct B2B,Aware EarDefender,Industrial,18,5144.79,9,Wholesale,paid_search,checkout_start,N
+ORD-20334,2024-05-01,Amazon,Aware EarBud,Defense,20,4658.03,6,New,paid_search,add_to_cart,Y
+ORD-20335,2024-05-03,Amazon,Aware EarDefender,Industrial,23,5088.24,12,Returning,referral,checkout_start,N
+ORD-20336,2024-05-04,awarecbw.com,Aware EarShield,Sports,9,1634.53,13,Returning,paid_search,add_to_cart,N
+ORD-20337,2024-05-04,awaredefense.us,Aware EarBud,Healthcare,19,5447.55,11,New,organic_search,checkout_start,N
+ORD-20338,2024-05-04,awarecbw.com,Aware CEP,Sports,15,3963.51,10,Returning,social,checkout_start,N
+ORD-20339,2024-05-06,awareindustrial.com,Aware CEP,Defense,22,4752.22,12,Wholesale,email,add_to_cart,N
+ORD-20340,2024-05-07,Amazon,Aware EchoLock,Sports,8,1737.66,4,Wholesale,referral,add_to_cart,N
+ORD-20341,2024-05-07,awareindustrial.com,3D Ear Scan,Sports,26,6666.75,8,Wholesale,social,checkout_start,Y
+ORD-20342,2024-05-07,awaredefense.us,3D Ear Scan,Healthcare,15,3215.74,12,Wholesale,paid_search,purchase,N
+ORD-20343,2024-05-08,Amazon,Aware RadioCOMM,Healthcare,13,3851.19,5,Wholesale,referral,purchase,N
+ORD-20344,2024-05-08,awaredefense.us,Aware RadioCOMM,Defense,6,982.17,14,Returning,email,add_to_cart,N
+ORD-20345,2024-05-10,awarecbw.com,3D Ear Scan,Defense,26,5698.69,11,Wholesale,paid_search,purchase,N
+ORD-20346,2024-05-10,awaredefense.us,Aware EarDefender,Defense,29,7153.91,10,Wholesale,direct,add_to_cart,N
+ORD-20347,2024-05-12,awaredefense.us,Aware CEP,Healthcare,11,2548.08,2,Returning,referral,checkout_start,N
+ORD-20348,2024-05-13,Amazon,Aware EarBud,Healthcare,25,5979.02,9,New,referral,add_to_cart,N
+ORD-20349,2024-05-14,Direct B2B,Aware EarShield,Sports,11,2882.0,14,New,social,add_to_cart,N
+ORD-20350,2024-05-17,awarecbw.com,Aware EchoLock,Industrial,18,4468.97,12,Wholesale,email,checkout_start,N
+ORD-20351,2024-05-20,Direct B2B,Aware EarDefender,Sports,2,549.98,4,Wholesale,organic_search,purchase,N
+ORD-20352,2024-05-22,awaredefense.us,Aware EarDefender,Industrial,26,6996.7,13,Wholesale,email,purchase,N
+ORD-20353,2024-05-25,awaredefense.us,Aware EchoLock,Defense,10,2125.6,6,New,paid_search,purchase,N
+ORD-20354,2024-05-28,awareindustrial.com,Aware EchoLock,Healthcare,4,891.59,6,Returning,referral,checkout_start,N
+ORD-20355,2024-05-31,awarecbw.com,Aware EarShield,Defense,2,302.34,7,New,email,purchase,N
+ORD-20356,2024-05-31,Direct B2B,3D Ear Scan,Healthcare,12,3529.32,10,Returning,referral,checkout_start,N
+ORD-20357,2024-06-02,awarecbw.com,Aware RadioCOMM,Defense,12,2341.75,14,Returning,referral,checkout_start,N
+ORD-20358,2024-06-05,awareindustrial.com,Aware RadioCOMM,Sports,25,4844.01,5,Wholesale,social,purchase,N
+ORD-20359,2024-06-07,awaredefense.us,Aware EarShield,Sports,10,2334.7,7,Wholesale,direct,checkout_start,Y
+ORD-20360,2024-06-09,Amazon,Aware EarShield,Healthcare,30,8980.58,10,Wholesale,paid_search,checkout_start,N
+ORD-20361,2024-06-10,awaredefense.us,Aware EarBud,Healthcare,25,4437.57,12,Wholesale,organic_search,add_to_cart,N
+ORD-20362,2024-06-11,Direct B2B,Aware EarBud,Defense,22,5169.3,12,New,paid_search,checkout_start,Y
+ORD-20363,2024-06-12,awareindustrial.com,Aware EchoLock,Industrial,11,2845.58,4,New,social,purchase,N
+ORD-20364,2024-06-15,Amazon,Aware CEP,Sports,8,1855.95,3,Returning,paid_search,add_to_cart,Y
+ORD-20365,2024-06-16,Direct B2B,3D Ear Scan,Defense,28,7538.59,2,New,paid_search,add_to_cart,N
+ORD-20366,2024-06-19,Direct B2B,Aware EchoLock,Sports,8,2045.29,12,New,paid_search,checkout_start,N
+ORD-20367,2024-06-22,Amazon,3D Ear Scan,Sports,15,3713.39,12,Returning,direct,checkout_start,N
+ORD-20368,2024-06-25,awaredefense.us,3D Ear Scan,Industrial,24,4753.97,3,Returning,paid_search,checkout_start,N
+ORD-20369,2024-06-27,Direct B2B,3D Ear Scan,Industrial,9,1430.45,14,Returning,direct,checkout_start,N
+ORD-20370,2024-06-27,awaredefense.us,Aware EarBud,Healthcare,15,2575.42,14,Wholesale,referral,purchase,N
+ORD-20371,2024-06-27,awareindustrial.com,Aware CEP,Industrial,12,1866.45,13,Wholesale,organic_search,purchase,N
+ORD-20372,2024-06-30,Amazon,Aware EarShield,Industrial,10,1620.65,14,New,social,checkout_start,Y
+ORD-20373,2024-07-02,Amazon,Aware EarDefender,Defense,1,218.22,14,Wholesale,paid_search,purchase,N
+ORD-20374,2024-07-02,awarecbw.com,Aware EarShield,Sports,1,268.24,2,Wholesale,email,checkout_start,Y
+ORD-20375,2024-07-04,awarecbw.com,Aware EarBud,Healthcare,20,5753.86,5,Returning,email,checkout_start,N
+ORD-20376,2024-07-06,awarecbw.com,Aware EarDefender,Healthcare,6,1714.42,2,Wholesale,paid_search,checkout_start,N
+ORD-20377,2024-07-06,Amazon,Aware EarBud,Sports,15,3883.88,11,New,social,add_to_cart,N
+ORD-20378,2024-07-07,awaredefense.us,Aware RadioCOMM,Industrial,3,708.96,14,New,email,purchase,N
+ORD-20379,2024-07-10,Amazon,Aware EchoLock,Sports,27,5917.76,12,Returning,paid_search,checkout_start,N
+ORD-20380,2024-07-13,Direct B2B,Aware CEP,Sports,27,6068.41,3,New,social,purchase,Y
+ORD-20381,2024-07-15,Amazon,Aware EchoLock,Industrial,10,2721.46,2,Wholesale,email,purchase,N
+ORD-20382,2024-07-16,Amazon,Aware EarDefender,Sports,29,8181.97,5,Wholesale,email,purchase,N
+ORD-20383,2024-07-17,awaredefense.us,Aware EarBud,Healthcare,20,5488.23,7,New,paid_search,checkout_start,Y
+ORD-20384,2024-07-20,awaredefense.us,Aware EchoLock,Defense,5,1418.11,9,New,paid_search,purchase,Y
+ORD-20385,2024-07-21,Amazon,Aware EarBud,Healthcare,8,1244.98,14,Returning,direct,checkout_start,Y
+ORD-20386,2024-07-22,Amazon,Aware EarShield,Healthcare,8,1690.73,9,New,email,purchase,N
+ORD-20387,2024-07-23,Direct B2B,Aware EarBud,Healthcare,7,1616.77,11,Returning,organic_search,add_to_cart,N
+ORD-20388,2024-07-24,Direct B2B,Aware EarBud,Industrial,6,1327.46,2,New,paid_search,purchase,N
+ORD-20389,2024-07-24,Direct B2B,Aware EarBud,Defense,10,2306.92,2,Returning,email,purchase,N
+ORD-20390,2024-07-26,awaredefense.us,Aware RadioCOMM,Industrial,14,4037.22,12,Returning,organic_search,purchase,N
+ORD-20391,2024-07-29,Amazon,Aware EarShield,Healthcare,29,6288.18,14,Wholesale,direct,add_to_cart,Y
+ORD-20392,2024-07-31,Direct B2B,3D Ear Scan,Healthcare,27,7187.21,5,New,referral,purchase,N
+ORD-20393,2024-07-31,Direct B2B,Aware EchoLock,Defense,24,7051.0,2,New,paid_search,checkout_start,Y
+ORD-20394,2024-08-03,awareindustrial.com,Aware EarShield,Sports,19,2882.12,9,Returning,social,checkout_start,Y
+ORD-20395,2024-08-03,awareindustrial.com,3D Ear Scan,Sports,4,815.55,8,Returning,referral,checkout_start,N
+ORD-20396,2024-08-06,awarecbw.com,Aware EarBud,Industrial,14,2985.14,5,Wholesale,organic_search,purchase,Y
+ORD-20397,2024-08-08,awareindustrial.com,Aware EarBud,Industrial,15,2844.63,7,Returning,direct,checkout_start,N
+ORD-20398,2024-08-10,Direct B2B,Aware EarDefender,Defense,3,469.32,4,Wholesale,social,add_to_cart,N
+ORD-20399,2024-08-12,awareindustrial.com,3D Ear Scan,Defense,6,1301.89,2,New,referral,checkout_start,N
+ORD-20400,2024-08-13,Direct B2B,Aware EarBud,Defense,11,1740.42,3,Returning,direct,purchase,N
+ORD-20401,2024-08-15,awarecbw.com,Aware RadioCOMM,Healthcare,9,2270.77,5,Wholesale,email,checkout_start,Y
+ORD-20402,2024-08-18,Direct B2B,Aware EchoLock,Defense,17,4038.86,5,Wholesale,paid_search,purchase,N
+ORD-20403,2024-08-18,awaredefense.us,3D Ear Scan,Defense,1,227.0,9,Wholesale,paid_search,checkout_start,N
+ORD-20404,2024-08-19,awarecbw.com,Aware EarShield,Industrial,23,5732.43,9,New,referral,checkout_start,N
+ORD-20405,2024-08-21,Amazon,Aware RadioCOMM,Sports,19,4921.44,14,New,social,checkout_start,Y
+ORD-20406,2024-08-24,Direct B2B,Aware EarDefender,Sports,7,2083.68,4,New,direct,checkout_start,N
+ORD-20407,2024-08-26,Direct B2B,Aware CEP,Defense,22,5883.72,4,Returning,social,add_to_cart,Y
+ORD-20408,2024-08-27,awaredefense.us,Aware RadioCOMM,Industrial,26,5443.37,8,Wholesale,paid_search,checkout_start,N
+ORD-20409,2024-08-28,Direct B2B,Aware RadioCOMM,Sports,8,1497.47,3,Returning,organic_search,add_to_cart,Y
+ORD-20410,2024-08-28,Direct B2B,Aware CEP,Sports,13,3488.1,4,Wholesale,referral,checkout_start,N
+ORD-20411,2024-08-30,Amazon,3D Ear Scan,Sports,13,2162.62,9,New,referral,checkout_start,N
+ORD-20412,2024-09-01,awarecbw.com,Aware EchoLock,Industrial,8,1377.86,7,New,email,checkout_start,N
+ORD-20413,2024-09-04,Direct B2B,Aware EarDefender,Healthcare,6,1475.51,5,Wholesale,direct,checkout_start,N
+ORD-20414,2024-09-07,awaredefense.us,Aware RadioCOMM,Defense,21,4087.75,9,New,email,checkout_start,N
+ORD-20415,2024-09-10,awareindustrial.com,Aware RadioCOMM,Defense,29,7280.06,4,Wholesale,social,checkout_start,N
+ORD-20416,2024-09-10,Direct B2B,3D Ear Scan,Healthcare,10,2021.08,11,New,email,checkout_start,N
+ORD-20417,2024-09-10,awareindustrial.com,Aware RadioCOMM,Industrial,7,1847.43,12,Returning,organic_search,checkout_start,N
+ORD-20418,2024-09-12,awarecbw.com,Aware EarDefender,Industrial,16,3834.78,11,New,direct,purchase,Y
+ORD-20419,2024-09-12,Amazon,Aware EarBud,Healthcare,6,1067.25,12,Wholesale,direct,add_to_cart,Y
+ORD-20420,2024-09-15,awaredefense.us,Aware EchoLock,Sports,24,5482.45,4,Returning,email,add_to_cart,N
+ORD-20421,2024-09-18,awareindustrial.com,Aware EchoLock,Healthcare,2,590.64,9,New,social,checkout_start,N
+ORD-20422,2024-09-20,Amazon,3D Ear Scan,Healthcare,4,1145.41,2,Returning,social,add_to_cart,Y
+ORD-20423,2024-09-20,Direct B2B,Aware CEP,Healthcare,22,3418.89,4,Returning,direct,add_to_cart,N
+ORD-20424,2024-09-22,Direct B2B,Aware EarShield,Defense,5,1420.24,13,New,paid_search,checkout_start,N
+ORD-20425,2024-09-23,Amazon,3D Ear Scan,Defense,6,1384.57,13,Wholesale,social,purchase,N
+ORD-20426,2024-09-23,awaredefense.us,Aware EarBud,Defense,6,1763.72,7,New,direct,add_to_cart,N
+ORD-20427,2024-09-24,awarecbw.com,Aware CEP,Healthcare,22,4181.92,5,New,email,purchase,Y
+ORD-20428,2024-09-27,awareindustrial.com,Aware EarBud,Healthcare,28,7651.35,12,New,direct,add_to_cart,N
+ORD-20429,2024-09-27,awarecbw.com,Aware CEP,Industrial,23,5784.18,11,New,direct,add_to_cart,Y
+ORD-20430,2024-09-28,Amazon,Aware EarDefender,Industrial,26,4082.47,11,Returning,direct,purchase,N
+ORD-20431,2024-09-30,awarecbw.com,Aware EarShield,Healthcare,3,884.28,2,Wholesale,paid_search,checkout_start,N
+ORD-20432,2024-10-03,Amazon,Aware CEP,Defense,25,6198.27,12,New,email,checkout_start,N
+ORD-20433,2024-10-04,awaredefense.us,Aware EchoLock,Healthcare,14,4078.58,12,New,social,purchase,N
+ORD-20434,2024-10-07,awarecbw.com,Aware EarBud,Sports,17,4059.8,8,Returning,direct,purchase,N
+ORD-20435,2024-10-09,Direct B2B,Aware EarDefender,Industrial,16,2512.25,7,Returning,social,add_to_cart,N
+ORD-20436,2024-10-10,Direct B2B,Aware EarBud,Sports,4,1081.31,3,Returning,referral,purchase,N
+ORD-20437,2024-10-13,Amazon,Aware EchoLock,Defense,23,4649.67,10,New,organic_search,add_to_cart,N
+ORD-20438,2024-10-15,Amazon,Aware EarBud,Industrial,6,1438.19,12,New,email,purchase,N
+ORD-20439,2024-10-18,awarecbw.com,Aware RadioCOMM,Defense,4,837.65,8,Returning,organic_search,purchase,N
+ORD-20440,2024-10-21,Direct B2B,Aware CEP,Healthcare,8,1993.86,9,Wholesale,organic_search,checkout_start,N
+ORD-20441,2024-10-23,Amazon,Aware EarBud,Industrial,6,1196.17,9,Wholesale,referral,checkout_start,N
+ORD-20442,2024-10-25,awaredefense.us,Aware EarShield,Sports,16,3381.37,2,New,social,purchase,N
+ORD-20443,2024-10-27,Amazon,Aware CEP,Sports,23,6894.66,6,Returning,direct,checkout_start,N
+ORD-20444,2024-10-30,awarecbw.com,Aware CEP,Defense,29,8470.19,14,Returning,social,purchase,N
+ORD-20445,2024-10-31,Direct B2B,Aware EarDefender,Industrial,14,3817.25,2,Wholesale,email,add_to_cart,N
+ORD-20446,2024-11-01,awaredefense.us,Aware EarDefender,Industrial,1,298.43,2,New,social,add_to_cart,N
+ORD-20447,2024-11-01,awareindustrial.com,Aware EarDefender,Defense,24,5466.35,13,Returning,direct,checkout_start,Y
+ORD-20448,2024-11-01,Direct B2B,Aware CEP,Sports,11,1710.89,14,Returning,paid_search,add_to_cart,N
+ORD-20449,2024-11-01,awareindustrial.com,Aware CEP,Industrial,20,5549.52,5,Returning,organic_search,add_to_cart,Y
+ORD-20450,2024-11-01,awaredefense.us,3D Ear Scan,Industrial,21,3503.18,11,New,paid_search,checkout_start,Y
+ORD-20451,2024-11-01,awarecbw.com,Aware EarBud,Healthcare,22,5273.47,13,New,direct,add_to_cart,Y
+ORD-20452,2024-11-02,awareindustrial.com,Aware RadioCOMM,Healthcare,27,5101.89,3,New,paid_search,checkout_start,N
+ORD-20453,2024-11-02,awaredefense.us,Aware EarShield,Defense,27,5406.31,3,New,social,checkout_start,N
+ORD-20454,2024-11-03,Direct B2B,Aware RadioCOMM,Industrial,15,4202.33,3,Returning,direct,checkout_start,Y
+ORD-20455,2024-11-06,Amazon,Aware EarDefender,Defense,14,2455.52,2,New,referral,checkout_start,N
+ORD-20456,2024-11-09,awareindustrial.com,Aware CEP,Healthcare,20,5873.65,5,Returning,email,purchase,N
+ORD-20457,2024-11-11,awaredefense.us,Aware EarShield,Industrial,19,2890.62,10,New,email,checkout_start,N
+ORD-20458,2024-11-11,Direct B2B,Aware EarDefender,Sports,16,2583.93,5,Wholesale,direct,checkout_start,N
+ORD-20459,2024-11-12,Amazon,Aware CEP,Industrial,20,4899.55,4,New,direct,checkout_start,N
+ORD-20460,2024-11-12,awarecbw.com,Aware EarBud,Defense,20,4608.36,14,Returning,referral,checkout_start,Y
+ORD-20461,2024-11-14,Direct B2B,Aware EchoLock,Healthcare,20,5787.4,13,New,email,checkout_start,Y
+ORD-20462,2024-11-16,awaredefense.us,Aware EchoLock,Industrial,7,1352.25,11,Returning,direct,purchase,N
+ORD-20463,2024-11-17,awareindustrial.com,Aware EchoLock,Sports,12,1925.51,14,Returning,referral,add_to_cart,N
+ORD-20464,2024-11-17,awareindustrial.com,Aware EarBud,Defense,15,2709.8,8,Returning,social,add_to_cart,N
+ORD-20465,2024-11-20,awarecbw.com,Aware EarShield,Sports,24,5039.35,14,New,organic_search,purchase,N
+ORD-20466,2024-11-23,Direct B2B,Aware RadioCOMM,Healthcare,22,5417.57,8,New,social,purchase,N
+ORD-20467,2024-11-26,awareindustrial.com,Aware EarShield,Healthcare,2,565.18,2,New,paid_search,add_to_cart,N
+ORD-20468,2024-11-28,awareindustrial.com,Aware CEP,Industrial,19,4768.63,2,Wholesale,referral,purchase,N
+ORD-20469,2024-11-30,awarecbw.com,Aware EarDefender,Healthcare,24,5138.61,10,Returning,direct,purchase,Y
+ORD-20470,2024-12-01,awareindustrial.com,Aware EarDefender,Sports,18,3334.18,7,Wholesale,social,add_to_cart,Y
+ORD-20471,2024-12-04,awarecbw.com,Aware EchoLock,Industrial,7,1620.25,6,New,email,purchase,N
+ORD-20472,2024-12-04,awaredefense.us,Aware RadioCOMM,Defense,20,5000.34,13,Returning,paid_search,add_to_cart,N
+ORD-20473,2024-12-07,Amazon,Aware EchoLock,Defense,19,3066.81,7,Returning,email,purchase,N
+ORD-20474,2024-12-09,Direct B2B,Aware EarBud,Healthcare,6,1016.4,3,Wholesale,email,checkout_start,N
+ORD-20475,2024-12-09,awareindustrial.com,Aware EarDefender,Sports,23,5400.59,10,Wholesale,paid_search,checkout_start,Y
+ORD-20476,2024-12-12,Direct B2B,Aware EarBud,Defense,25,5265.89,12,Wholesale,social,checkout_start,N
+ORD-20477,2024-12-12,Direct B2B,Aware EchoLock,Healthcare,1,266.04,9,New,paid_search,purchase,N
+ORD-20478,2024-12-14,awaredefense.us,3D Ear Scan,Industrial,7,1290.02,2,Returning,social,add_to_cart,N
+ORD-20479,2024-12-17,awaredefense.us,Aware EarShield,Defense,16,4140.68,5,Returning,paid_search,purchase,N
+ORD-20480,2024-12-20,awareindustrial.com,Aware CEP,Defense,27,7314.64,4,Returning,social,add_to_cart,N
+ORD-20481,2024-12-21,awarecbw.com,Aware CEP,Industrial,3,883.31,10,New,referral,add_to_cart,N
+ORD-20482,2024-12-23,awareindustrial.com,Aware EchoLock,Defense,4,640.38,11,Returning,paid_search,checkout_start,N
+ORD-20483,2024-12-26,Direct B2B,Aware EchoLock,Industrial,21,4039.35,2,Wholesale,email,add_to_cart,Y
+ORD-20484,2024-12-26,awarecbw.com,Aware RadioCOMM,Healthcare,25,4282.39,12,New,email,purchase,N
+ORD-20485,2024-12-27,awareindustrial.com,Aware EarShield,Healthcare,9,1833.56,7,Wholesale,referral,checkout_start,N
+ORD-20486,2024-12-29,awarecbw.com,3D Ear Scan,Healthcare,8,1304.8,7,Wholesale,paid_search,purchase,Y
+ORD-20487,2024-12-31,awaredefense.us,3D Ear Scan,Sports,20,3849.61,6,Wholesale,social,purchase,Y
+ORD-20488,2025-01-03,Amazon,Aware EchoLock,Industrial,14,4191.43,5,New,email,purchase,N
+ORD-20489,2025-01-04,awareindustrial.com,Aware EarShield,Defense,4,721.29,13,Returning,referral,purchase,N
+ORD-20490,2025-01-07,awaredefense.us,3D Ear Scan,Industrial,21,3478.82,12,Returning,referral,add_to_cart,N
+ORD-20491,2025-01-07,awareindustrial.com,Aware CEP,Industrial,5,1057.63,14,Returning,organic_search,add_to_cart,N
+ORD-20492,2025-01-10,Amazon,Aware EarShield,Sports,4,871.82,11,Wholesale,organic_search,checkout_start,N
+ORD-20493,2025-01-10,Direct B2B,Aware EarDefender,Healthcare,8,1713.7,9,New,social,purchase,N
+ORD-20494,2025-01-12,Direct B2B,Aware EarShield,Sports,26,6854.64,11,Returning,paid_search,add_to_cart,N
+ORD-20495,2025-01-14,awaredefense.us,3D Ear Scan,Sports,25,7173.26,9,Wholesale,social,purchase,N
+ORD-20496,2025-01-15,Amazon,Aware CEP,Defense,18,5103.38,3,Returning,email,purchase,Y
+ORD-20497,2025-01-15,awareindustrial.com,Aware EchoLock,Sports,22,4449.56,13,New,direct,checkout_start,Y
+ORD-20498,2025-01-17,awaredefense.us,3D Ear Scan,Industrial,14,3812.88,7,New,paid_search,checkout_start,Y
+ORD-20499,2025-01-18,Amazon,Aware RadioCOMM,Sports,26,4742.84,10,New,email,checkout_start,Y
+ORD-20500,2025-01-18,awareindustrial.com,Aware EarDefender,Sports,15,4285.53,5,Wholesale,organic_search,checkout_start,N
+ORD-20501,2025-01-18,Direct B2B,3D Ear Scan,Sports,29,4793.5,8,Returning,direct,add_to_cart,N
+ORD-20502,2025-01-20,Amazon,Aware RadioCOMM,Sports,17,3591.79,12,New,direct,checkout_start,Y
+ORD-20503,2025-01-20,awarecbw.com,3D Ear Scan,Sports,4,872.26,2,Wholesale,referral,add_to_cart,N
+ORD-20504,2025-01-22,Direct B2B,3D Ear Scan,Healthcare,1,181.59,3,New,social,purchase,Y
+ORD-20505,2025-01-23,awarecbw.com,Aware RadioCOMM,Sports,17,4273.51,7,New,referral,add_to_cart,N
+ORD-20506,2025-01-25,Amazon,Aware EarDefender,Defense,29,5366.15,12,New,direct,purchase,Y
+ORD-20507,2025-01-27,Direct B2B,Aware RadioCOMM,Industrial,29,5205.81,7,New,direct,add_to_cart,N
+ORD-20508,2025-01-28,awarecbw.com,Aware EarDefender,Healthcare,11,2086.42,2,New,direct,add_to_cart,N
+ORD-20509,2025-01-31,awareindustrial.com,Aware RadioCOMM,Industrial,20,5343.26,14,Wholesale,organic_search,purchase,N
+ORD-20510,2025-02-03,Amazon,Aware CEP,Defense,18,3658.75,11,Returning,paid_search,add_to_cart,N
+ORD-20511,2025-02-03,awareindustrial.com,Aware EchoLock,Sports,27,7089.8,11,New,email,purchase,N
+ORD-20512,2025-02-04,awareindustrial.com,3D Ear Scan,Industrial,24,5647.82,13,Wholesale,referral,add_to_cart,N
+ORD-20513,2025-02-06,awareindustrial.com,Aware EchoLock,Sports,10,2237.49,14,Wholesale,direct,checkout_start,N
+ORD-20514,2025-02-07,awareindustrial.com,Aware CEP,Healthcare,28,7607.66,11,Wholesale,direct,checkout_start,N
+ORD-20515,2025-02-09,Direct B2B,Aware EarBud,Healthcare,29,6093.81,12,Returning,direct,purchase,N
+ORD-20516,2025-02-12,Amazon,Aware CEP,Sports,5,977.0,3,New,paid_search,purchase,N
+ORD-20517,2025-02-14,Direct B2B,Aware EarBud,Industrial,22,4878.88,8,New,direct,purchase,N
+ORD-20518,2025-02-16,awaredefense.us,Aware RadioCOMM,Industrial,28,6733.27,12,Returning,paid_search,add_to_cart,Y
+ORD-20519,2025-02-19,Direct B2B,Aware EchoLock,Industrial,30,4644.74,11,Returning,referral,checkout_start,N
+ORD-20520,2025-02-21,Amazon,Aware EchoLock,Defense,15,4176.98,8,New,email,purchase,N
+ORD-20521,2025-02-23,awarecbw.com,Aware EchoLock,Healthcare,8,1918.15,14,Returning,paid_search,checkout_start,N
+ORD-20522,2025-02-23,awarecbw.com,Aware RadioCOMM,Healthcare,13,2198.14,3,Wholesale,social,checkout_start,N
+ORD-20523,2025-02-25,awareindustrial.com,Aware EarShield,Defense,5,1465.87,2,New,email,add_to_cart,N
+ORD-20524,2025-02-25,awaredefense.us,Aware RadioCOMM,Defense,20,3479.9,3,New,paid_search,purchase,N
+ORD-20525,2025-02-28,awarecbw.com,3D Ear Scan,Healthcare,27,7607.44,14,Wholesale,email,add_to_cart,N
+ORD-20526,2025-02-28,awareindustrial.com,Aware EchoLock,Sports,17,3833.8,12,New,direct,purchase,Y
+ORD-20527,2025-03-02,Direct B2B,Aware EchoLock,Sports,8,1269.17,11,New,social,checkout_start,N
+ORD-20528,2025-03-05,awareindustrial.com,Aware CEP,Defense,21,3218.07,2,Wholesale,social,checkout_start,N
+ORD-20529,2025-03-07,Direct B2B,Aware EarBud,Defense,29,8500.75,6,Wholesale,email,add_to_cart,N
+ORD-20530,2025-03-10,awarecbw.com,Aware EarDefender,Defense,2,551.82,8,New,direct,checkout_start,N
+ORD-20531,2025-03-11,awaredefense.us,Aware CEP,Healthcare,4,795.67,5,Returning,paid_search,purchase,N
+ORD-20532,2025-03-14,awareindustrial.com,3D Ear Scan,Industrial,16,3393.52,11,Returning,direct,add_to_cart,N
+ORD-20533,2025-03-15,awareindustrial.com,Aware RadioCOMM,Defense,5,813.99,6,New,paid_search,checkout_start,N
+ORD-20534,2025-03-17,awarecbw.com,Aware EarDefender,Industrial,17,4217.31,7,Returning,organic_search,add_to_cart,N
+ORD-20535,2025-03-18,Amazon,Aware EarDefender,Industrial,14,3273.53,8,New,paid_search,purchase,N
+ORD-20536,2025-03-20,awarecbw.com,Aware EarDefender,Healthcare,23,3464.35,11,Returning,email,add_to_cart,N
+ORD-20537,2025-03-23,awarecbw.com,Aware EarShield,Sports,26,7338.35,7,Wholesale,direct,checkout_start,N
+ORD-20538,2025-03-26,awareindustrial.com,Aware EarShield,Industrial,14,2873.34,4,New,paid_search,checkout_start,N
+ORD-20539,2025-03-28,awarecbw.com,Aware CEP,Industrial,10,1920.6,12,Returning,referral,add_to_cart,Y
+ORD-20540,2025-03-30,Direct B2B,Aware EarShield,Sports,19,5232.5,12,New,organic_search,purchase,Y
+ORD-20541,2025-04-02,awarecbw.com,Aware EarDefender,Defense,11,1974.54,14,New,email,checkout_start,N
+ORD-20542,2025-04-03,awarecbw.com,Aware EarShield,Defense,8,1638.35,5,Wholesale,referral,checkout_start,Y
+ORD-20543,2025-04-06,awaredefense.us,Aware EarDefender,Industrial,9,1767.15,3,New,direct,purchase,N
+ORD-20544,2025-04-07,awareindustrial.com,3D Ear Scan,Healthcare,25,4087.67,8,New,social,purchase,N
+ORD-20545,2025-04-08,Direct B2B,Aware EarShield,Defense,19,5655.81,2,Wholesale,email,checkout_start,N
+ORD-20546,2025-04-10,awaredefense.us,Aware CEP,Healthcare,23,6694.96,12,Wholesale,referral,purchase,Y
+ORD-20547,2025-04-13,Direct B2B,Aware EchoLock,Sports,11,2921.43,5,Wholesale,email,purchase,N
+ORD-20548,2025-04-14,Direct B2B,Aware EarBud,Industrial,26,6769.33,5,New,direct,add_to_cart,Y
+ORD-20549,2025-04-14,Amazon,3D Ear Scan,Sports,14,2878.55,7,New,social,checkout_start,Y
+ORD-20550,2025-04-14,awareindustrial.com,Aware RadioCOMM,Defense,5,1410.93,13,New,social,add_to_cart,N
+ORD-20551,2025-04-17,Direct B2B,Aware EarBud,Defense,17,4138.76,8,Wholesale,paid_search,purchase,Y
+ORD-20552,2025-04-19,awareindustrial.com,Aware CEP,Industrial,9,2218.18,9,Wholesale,social,purchase,N
+ORD-20553,2025-04-20,awarecbw.com,Aware EarBud,Industrial,30,7207.58,11,New,email,checkout_start,N
+ORD-20554,2025-04-23,awarecbw.com,3D Ear Scan,Sports,27,4805.38,7,Wholesale,referral,add_to_cart,Y
+ORD-20555,2025-04-23,awarecbw.com,Aware RadioCOMM,Healthcare,9,1978.88,11,Returning,paid_search,add_to_cart,N
+ORD-20556,2025-04-24,awareindustrial.com,Aware EchoLock,Sports,30,6386.06,8,Returning,referral,purchase,Y
+ORD-20557,2025-04-26,awaredefense.us,Aware RadioCOMM,Defense,26,4139.76,13,Wholesale,social,add_to_cart,Y
+ORD-20558,2025-04-27,Direct B2B,Aware RadioCOMM,Sports,12,3174.56,4,Returning,organic_search,add_to_cart,N
+ORD-20559,2025-04-28,Amazon,Aware EarBud,Industrial,28,6118.72,6,Returning,referral,purchase,N
+ORD-20560,2025-04-30,Direct B2B,3D Ear Scan,Healthcare,24,5021.35,12,New,paid_search,purchase,Y
+ORD-20561,2025-04-30,awareindustrial.com,Aware RadioCOMM,Defense,10,2451.62,7,Returning,organic_search,add_to_cart,N
+ORD-20562,2025-04-30,Direct B2B,Aware RadioCOMM,Defense,17,3435.79,9,New,paid_search,purchase,N
+ORD-20563,2025-04-30,awaredefense.us,Aware RadioCOMM,Industrial,22,4207.34,11,Returning,referral,purchase,N
+ORD-20564,2025-05-02,Direct B2B,3D Ear Scan,Defense,16,2420.75,13,Returning,referral,add_to_cart,N
+ORD-20565,2025-05-04,Direct B2B,Aware EarDefender,Defense,12,1824.71,5,Wholesale,social,add_to_cart,Y
+ORD-20566,2025-05-06,awareindustrial.com,3D Ear Scan,Industrial,6,938.06,6,Wholesale,social,add_to_cart,N
+ORD-20567,2025-05-08,Amazon,Aware EarDefender,Sports,9,2588.97,13,Wholesale,direct,add_to_cart,Y
+ORD-20568,2025-05-08,awaredefense.us,3D Ear Scan,Industrial,16,4705.86,10,New,organic_search,add_to_cart,N
+ORD-20569,2025-05-10,Amazon,Aware EarShield,Healthcare,25,4766.66,9,New,paid_search,checkout_start,N
+ORD-20570,2025-05-11,Direct B2B,Aware EchoLock,Healthcare,12,1978.21,3,Wholesale,paid_search,purchase,N
+ORD-20571,2025-05-11,Direct B2B,Aware CEP,Defense,2,395.85,9,Returning,referral,purchase,N
+ORD-20572,2025-05-12,Direct B2B,Aware EarShield,Sports,23,3756.04,10,New,social,checkout_start,Y
+ORD-20573,2025-05-12,awarecbw.com,Aware CEP,Industrial,10,2565.06,10,Wholesale,email,add_to_cart,Y
+ORD-20574,2025-05-14,Direct B2B,Aware EarDefender,Sports,26,5712.79,8,Returning,direct,checkout_start,N
+ORD-20575,2025-05-14,Amazon,Aware EarBud,Healthcare,4,1096.97,6,New,social,checkout_start,Y
+ORD-20576,2025-05-15,Direct B2B,Aware EchoLock,Industrial,2,443.31,14,Returning,email,purchase,N
+ORD-20577,2025-05-16,awarecbw.com,Aware EarBud,Defense,17,3451.27,4,Returning,organic_search,purchase,N
+ORD-20578,2025-05-19,Amazon,Aware EarBud,Defense,26,7147.37,8,Returning,direct,purchase,Y
+ORD-20579,2025-05-21,awareindustrial.com,Aware RadioCOMM,Healthcare,30,7521.53,4,Returning,direct,checkout_start,N
+ORD-20580,2025-05-23,awaredefense.us,Aware EchoLock,Defense,25,3939.09,3,Wholesale,referral,checkout_start,N
+ORD-20581,2025-05-26,awareindustrial.com,3D Ear Scan,Healthcare,25,5264.37,12,Wholesale,social,add_to_cart,N
+ORD-20582,2025-05-28,Amazon,3D Ear Scan,Sports,21,4096.54,10,Wholesale,social,purchase,N
+ORD-20583,2025-05-30,Amazon,Aware EchoLock,Sports,1,293.34,10,Wholesale,referral,add_to_cart,N
+ORD-20584,2025-06-01,Direct B2B,Aware EarDefender,Sports,21,3425.09,4,Returning,email,checkout_start,N
+ORD-20585,2025-06-02,Direct B2B,3D Ear Scan,Healthcare,2,517.86,14,New,paid_search,purchase,Y
+ORD-20586,2025-06-03,awareindustrial.com,Aware EchoLock,Industrial,15,3002.84,14,New,paid_search,purchase,Y
+ORD-20587,2025-06-03,Direct B2B,Aware EarDefender,Sports,1,279.01,3,Returning,email,checkout_start,N
+ORD-20588,2025-06-03,awareindustrial.com,3D Ear Scan,Industrial,21,5269.53,7,New,organic_search,checkout_start,N
+ORD-20589,2025-06-06,awaredefense.us,Aware CEP,Healthcare,16,3567.49,7,Wholesale,paid_search,add_to_cart,N
+ORD-20590,2025-06-08,awaredefense.us,Aware CEP,Defense,24,4329.22,10,Wholesale,organic_search,checkout_start,N
+ORD-20591,2025-06-10,Direct B2B,Aware RadioCOMM,Sports,4,1006.76,10,New,social,checkout_start,N
+ORD-20592,2025-06-10,awareindustrial.com,Aware EchoLock,Healthcare,15,3981.64,9,New,social,add_to_cart,N
+ORD-20593,2025-06-11,Amazon,Aware EarShield,Healthcare,29,8008.66,14,New,paid_search,purchase,N
+ORD-20594,2025-06-14,Amazon,Aware EarShield,Industrial,4,1056.87,6,Returning,email,checkout_start,N
+ORD-20595,2025-06-15,awareindustrial.com,Aware EarShield,Defense,29,5967.87,7,Wholesale,organic_search,checkout_start,N
+ORD-20596,2025-06-16,awareindustrial.com,Aware EarShield,Healthcare,14,3890.29,2,Wholesale,organic_search,add_to_cart,N
+ORD-20597,2025-06-19,awarecbw.com,Aware EarDefender,Healthcare,28,7758.36,6,Wholesale,social,purchase,N
+ORD-20598,2025-06-22,awarecbw.com,Aware RadioCOMM,Industrial,9,1749.61,13,Wholesale,organic_search,checkout_start,N
+ORD-20599,2025-06-25,awaredefense.us,Aware EarBud,Healthcare,12,3025.52,14,Wholesale,email,purchase,N
