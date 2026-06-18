@@ -71,4 +71,4 @@ python python/ecommerce_analysis.py
 Shopify API · Google Analytics (GA4) · BigQuery · GCP · Power BI · SQL · Advanced Excel · Power Automate
 
 ---
-*For technical discussion, connect via [LinkedIn](https://linkedin.com/in/ankitbharti2834).*
+*For technical discussion, connect via [LinkedIn](https://linkedin.com/in/a-bharti/).*
